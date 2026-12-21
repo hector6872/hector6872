@@ -20,6 +20,7 @@
 - [ib-journal](https://github.com/hector6872/ib-journal) - Lightweight, self-hosted Interactive Brokers (IBKR) trading journal and analytics suite
 - [github-to-gitlab-mirror](https://github.com/hector6872/github-to-gitlab-mirror) - Lightweight script to mirror all GitHub repositories to GitLab with automated synchronization
 - [micro-ide](https://github.com/hector6872/micro-ide) - Lightweight Rust TUI built around AI coding agents with live Git diff, quick editor, and integrated terminal
+- [etf-dash](https://github.com/hector6872/etf-dash) - Interactive dashboard comparing daily performance and momentum of US and European ETFs
 
 ### ✍️ [Writing](https://github.com/hector6872/Writings)
 - Articles on [Medium](https://medium.com/@hector6872) and [dev.to](https://dev.to/hector6872)
